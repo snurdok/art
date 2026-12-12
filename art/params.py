@@ -1858,3 +1858,8 @@ FONT_COUNTER = len(FONT_NAMES)  # pragma: no cover
 ART_COUNTER = len(ART_NAMES)  # pragma: no cover
 DECORATION_COUNTER = len(DECORATION_NAMES)  # pragma: no cover
 DEFAULT_FONT = "standard"  # pragma: no cover
+
+RUZGAR_CAT = r"""   /\_/\
+  ( o.o )
+   > ^ <"""
+RUZGAR_NAME = "Ruzgar"

@@ -7,6 +7,7 @@ from .utils import distance_calc, indirect_font, indirect_decoration
 from .params import art_dic, standard_dic
 from .params import fancy1_dic
 from .params import DEFAULT_FONT, MIX_FILTERED_FONTS
+from .params import RUZGAR_CAT, RUZGAR_NAME
 from .params import FONT_MAP, DECORATIONS_MAP
 from .params import ART_NAMES, DECORATION_NAMES, FONT_NAMES, UPPERCASE_FONTS, NON_ASCII_FONTS, RANDOM_FILTERED_ARTS
 from .params import NON_ASCII_ARTS
@@ -278,6 +279,17 @@ def line(length=15, height=1, char='#'):
 
     line_str = char * length
     return "\n".join([line_str] * height)
+
+
+def ruzgar_card(font=DEFAULT_FONT):
+    """
+    Return Ruzgar card: a cat drawing with the name Ruzgar as text art below it.
+
+    :param font: font of the name banner
+    :type font: str
+    :return: card as str
+    """
+    return RUZGAR_CAT + "\n" + text2art(RUZGAR_NAME, font=font)
 
 
 def decor(decoration, reverse=False, both=False):

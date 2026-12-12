@@ -5,6 +5,10 @@
 >>> import sys
 >>> from art import *
 >>> import string
+>>> "( o.o )" in ruzgar_card()
+True
+>>> ruzgar_card() == ruzgar_card(font="standard")
+True
 >>> lprint(length=10, height=1, char="#")
 ##########
 >>> lprint(length=15, height=2, char="*")
